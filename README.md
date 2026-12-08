@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="Clinical Scribe logo" width="120">
+</p>
+
 <h1 align="center">Clinical Scribe — Privacy-Preserving AI Scribe & Diagnostic Copilot</h1>
 
 <p align="center">
